@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+postgres/
+data/
+*.dump
+*.apk
+*.tar
+*.sqlite*
+*.db
+*.pem
+*.p12
+*.jks
+*.keystore
